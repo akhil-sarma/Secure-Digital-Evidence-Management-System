@@ -1,0 +1,71 @@
+body{
+
+    background:#203864;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    height:100vh;
+
+    font-family:"Segoe UI",sans-serif;
+
+}
+
+.login-card{
+
+    width:420px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+}
+
+.login-card h2{
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+    color:#203864;
+
+}
+
+.login-card p{
+
+    text-align:center;
+
+    color:gray;
+
+    margin-bottom:25px;
+
+}
+
+.form-control{
+
+    padding:12px;
+
+}
+
+.btn-primary{
+
+    background:#203864;
+
+    border:none;
+
+    padding:12px;
+
+}
+
+.btn-primary:hover{
+
+    background:#365b96;
+
+}
